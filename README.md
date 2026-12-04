@@ -15,17 +15,17 @@ feel free to check out what i've been working on!
 --------------------------------------------------
   GITHUB ACTIVITY
 --------------------------------------------------
-  Authored Commits                432
-  Lines Added               1,035,077
-  Lines Deleted               115,141
-  Repositories                     30
+  Authored Commits                416
+  Lines Added               1,031,327
+  Lines Deleted               114,753
+  Repositories                     29
 
   Top Languages (by authored additions)
-  Python                  35.5%
-  TypeScript              35.2%
-  CSS                      9.0%
-  Go                       8.7%
-  JavaScript               7.7%
+  TypeScript              36.4%
+  Python                  34.9%
+  CSS                      9.3%
+  Go                       9.0%
+  JavaScript               6.4%
 --------------------------------------------------
 ```
 <!-- STATS_END -->
